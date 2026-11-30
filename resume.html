@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume — Nyan Lin Maung</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* Resume-specific layout (screen + print) */
+    .resume-page { max-width: 860px; margin: 40px auto; padding: 0 20px 60px; }
+    .resume-toolbar { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; margin-bottom: 22px; }
+    .resume-toolbar .btn { width: auto; }
+    .resume-sheet { background: #fff; color: #15203a; border-radius: 16px; padding: 54px 56px; box-shadow: 0 24px 60px rgba(0,0,0,.35); }
+    .resume-sheet h1 { font-size: 2.2rem; letter-spacing: -0.03em; margin-bottom: 4px; color: #15203a; }
+    .resume-sheet h2 { font-size: 1rem; text-transform: uppercase; letter-spacing: .12em; color: #4867c9; border-bottom: 2px solid #dde4f7; padding-bottom: 6px; margin: 28px 0 14px; }
+    .resume-sheet h3 { font-size: 1.02rem; margin: 0 0 2px; color: #15203a; }
+    .resume-sheet p, .resume-sheet li { color: #44506d; font-size: .93rem; }
+    .resume-contact { display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: .88rem; color: #44506d; margin-bottom: 8px; }
+    .resume-contact a { color: #4867c9; }
+    .resume-entry { margin-bottom: 18px; }
+    .resume-entry-head { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+    .resume-entry-head span { font-size: .82rem; color: #4867c9; font-weight: 700; }
+    .resume-sheet ul { display: flex; flex-wrap: wrap; gap: 8px; }
+    .resume-sheet ul li { background: #eef2fd; border-radius: 999px; padding: 5px 12px; font-size: .82rem; }
+    .resume-sheet .resume-projects li { display: block; background: none; padding: 0 0 0 18px; position: relative; margin-bottom: 7px; border-radius: 0; }
+    .resume-sheet .resume-projects li::before { content: "•"; position: absolute; left: 4px; color: #4867c9; }
+
+    @media print {
+      @page { margin: 14mm; }
+      body { background: #fff !important; color: #15203a !important; }
+      .site-header, .site-footer, .resume-toolbar { display: none !important; }
+      .resume-page { margin: 0; padding: 0; max-width: none; }
+      .resume-sheet { box-shadow: none; border-radius: 0; padding: 0; }
+      a { text-decoration: none; }
+    }
+
+    @media (max-width: 600px) {
+      .resume-sheet { padding: 30px 22px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Resume navigation">
+      <a class="brand" href="index.html"><span class="brand-mark">NLM</span><span class="brand-text">Nyan Lin Maung</span></a>
+      <a href="index.html" class="btn btn-outline">← Back to portfolio</a>
+    </nav>
+  </header>
+
+  <div class="resume-page">
+    <div class="resume-toolbar">
+      <p class="eyebrow" style="margin:0;">Printable CV</p>
+      <button class="btn btn-primary" onclick="window.print()">Print / Save as PDF 🖨️</button>
+    </div>
+
+    <article class="resume-sheet">
+      <h1>Nyan Lin Maung</h1>
+      <p style="font-weight:600;color:#4867c9;margin-bottom:10px;">3rd Year ICT Student | Aspiring Web Developer</p>
+      <div class="resume-contact">
+        <span>📧 <a href="mailto:hello@example.com">hello@example.com</a></span>
+        <span>📍 Your city, your country</span>
+        <span>🔗 <a href="https://github.com/your-username">github.com/your-username</a></span>
+        <span>💼 <a href="https://www.linkedin.com/in/your-profile">linkedin.com/in/your-profile</a></span>
+      </div>
+
+      <h2>Profile</h2>
+      <p>Motivated Information &amp; Communication Technology student with hands-on experience building responsive websites and small applications. Comfortable with HTML, CSS, JavaScript, Python, and Git. Eager to apply classroom knowledge to real-world projects and internships.</p>
+
+      <h2>Education</h2>
+      <div class="resume-entry">
+        <div class="resume-entry-head"><h3>B.Sc. in Information &amp; Communication Technology</h3><span>2023 – Present</span></div>
+        <p>University / Institute Name — 3rd year.</p>
+        <p>Relevant coursework: Web Development, Database Systems, Data Structures, Computer Networking, Software Engineering.</p>
+      </div>
+      <div class="resume-entry">
+        <div class="resume-entry-head"><h3>Foundation / Pre-university studies</h3><span>2022 – 2023</span></div>
+        <p>Built a foundation in programming logic, mathematics, and computer fundamentals.</p>
+      </div>
+
+      <h2>Technical Skills</h2>
+      <ul>
+        <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Python</li><li>Node.js (basics)</li>
+        <li>SQL (basics)</li><li>Git &amp; GitHub</li><li>Responsive Design</li><li>Figma</li><li>MS Excel</li>
+      </ul>
+
+      <h2>Selected Projects</h2>
+      <ul class="resume-projects">
+        <li><strong>Course Tracker</strong> — dashboard for assignments and deadlines (HTML, CSS, JavaScript, LocalStorage).</li>
+        <li><strong>Inventory Manager</strong> — CRUD app with search and low-stock alerts (JavaScript, REST API).</li>
+        <li><strong>Feedback Analyzer</strong> — summarizes student feedback with text statistics (Python, Pandas).</li>
+        <li><strong>Personal Portfolio</strong> — responsive portfolio site (HTML, CSS, JavaScript).</li>
+      </ul>
+
+      <h2>Interests &amp; Activities</h2>
+      <p>Web development, UI design, open-source exploration, helping peers with debugging, and continuous learning through online courses.</p>
+    </article>
+  </div>
+</body>
+</html>
