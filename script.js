@@ -39,6 +39,32 @@ if ('IntersectionObserver' in window) {
   sections.forEach((section) => navObserver.observe(section));
 }
 
+// --- Scroll reveal for content blocks ---
+const revealTargets = document.querySelectorAll(
+  '.section-title, .section-head-row, .placeholder-grid, .tool-grid, .timeline, .gradient-panel, .contact-form, .social-row'
+);
+
+if (revealTargets.length) {
+  if ('IntersectionObserver' in window) {
+    const revealObserver = new IntersectionObserver(
+      (entries, observer) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        });
+      },
+      { threshold: 0.12 }
+    );
+    revealTargets.forEach((target) => {
+      target.classList.add('reveal');
+      revealObserver.observe(target);
+    });
+  } else {
+    revealTargets.forEach((target) => target.classList.add('visible'));
+  }
+}
+
 // --- Contact form -> open Gmail with the message ready to send ---
 const contactForm = document.getElementById('contactForm');
 
