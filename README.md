@@ -5,6 +5,7 @@ Built with plain HTML, CSS, and JavaScript — no build tools or dependencies re
 
 ## Profile
 
+- **Live site:** <https://hlahlalay207221-gif.github.io/nyan-lin-maung-portfolio/>
 - **GitHub profile:** <https://github.com/hlahlalay207221-gif>
 - **Portfolio repository:** <https://github.com/hlahlalay207221-gif/nyan-lin-maung-portfolio>
 
