@@ -34,31 +34,12 @@ if ('IntersectionObserver' in window) {
         });
       });
     },
-    { threshold: 0.35, rootMargin: '-10% 0px -55% 0px' }
+    { threshold: 0.3, rootMargin: '-10% 0px -55% 0px' }
   );
   sections.forEach((section) => navObserver.observe(section));
 }
 
-// --- Animate skill bars when they scroll into view ---
-const bars = document.querySelectorAll('.bar-fill');
-
-if ('IntersectionObserver' in window && bars.length) {
-  const barObserver = new IntersectionObserver(
-    (entries, observer) => {
-      entries.forEach((entry) => {
-        if (!entry.isIntersecting) return;
-        entry.target.style.width = entry.target.dataset.level || '0%';
-        observer.unobserve(entry.target);
-      });
-    },
-    { threshold: 0.6 }
-  );
-  bars.forEach((bar) => barObserver.observe(bar));
-} else {
-  bars.forEach((bar) => { bar.style.width = bar.dataset.level || '0%'; });
-}
-
-// --- Contact form -> open the user's email app ---
+// --- Contact form -> open Gmail with the message ready to send ---
 const contactForm = document.getElementById('contactForm');
 
 if (contactForm) {
@@ -72,11 +53,8 @@ if (contactForm) {
     const subject = `Portfolio message from ${name}`;
     const body = `${message}\n\n— ${name}\n${email}`;
 
-    // TODO: change this address to your real email.
-    const to = 'hello@example.com';
-
     window.location.href =
-      `mailto:${to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      `mailto:hlahlalay207221@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   });
 }
 
