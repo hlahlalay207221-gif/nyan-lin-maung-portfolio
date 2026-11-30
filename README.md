@@ -3,6 +3,11 @@
 A responsive, single-page portfolio for **Nyan Lin Maung**, a 3rd-year ICT student.
 Built with plain HTML, CSS, and JavaScript — no build tools or dependencies required.
 
+## Profile
+
+- **GitHub profile:** <https://github.com/hlahlalay207221-gif>
+- **Portfolio repository:** <https://github.com/hlahlalay207221-gif/nyan-lin-maung-portfolio>
+
 ## Sections
 
 - **Navigation** — sticky navbar with mobile menu and active-section highlighting
